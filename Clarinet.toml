@@ -9,6 +9,11 @@ requirements = []
 path = 'contracts/pharma-traceability-contract.clar'
 clarity_version = 2
 epoch = 2.5
+
+[contracts.pharma-tracking-contract]
+path = 'contracts/pharma-tracking-contract.clar'
+clarity_version = 2
+epoch = 2.5
 [repl.analysis]
 passes = ['check_checker']
 
